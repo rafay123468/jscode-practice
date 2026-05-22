@@ -1,0 +1,262 @@
+// Qno 1 // Take user input
+// let firstName = prompt("Enter your first name:");
+// let lastName = prompt("Enter your last name:");
+
+// // Merge first and last name
+// let fullName = firstName + " " + lastName;
+
+// // Greet the user
+// alert("Hello, " + fullName + "!");
+
+
+
+
+// Q2Take user input
+// let favoritePhone = prompt("Enter your favorite mobile phone model:");
+
+// Find the length of input
+// let lengthOfInput = favoritePhone.length;
+
+// Display the result in browser
+// document.write("My favorite phone is: " + favoritePhone + "<br>");
+// document.write("Length of string: " + lengthOfInput);
+
+
+
+// Q3 Store the word in a variable
+// let country = "Pakistani";
+
+// Find the index of letter "n"
+// let index = country.indexOf("n");
+
+// Display the result in browser
+// document.write("String: " + country + "<br>");
+// document.write("Index of 'n': " + index);
+
+
+// Q 4 Store the string in a variable
+// let text = "Hello World";
+
+// Find the last index of letter "l"
+// let lastIndex = text.lastIndexOf("l");
+
+// Display the result in browser
+// document.write("String: " + text + "<br>");
+// document.write("Last index of 'l': " + lastIndex);
+
+
+
+//Q5  Store the word in a variable
+// let country = "Pakistani";
+
+// // Find the character at 3rd index
+// let character = country.charAt(3);
+
+// // Display the result in browser
+// document.write("String: " + country + "<br>");
+// document.write("Character at index 3: " + character);
+
+// Q6Take user input
+// let firstName = prompt("Enter your first name:");
+// let lastName = prompt("Enter your last name:");
+
+// Merge first and last name using concat() method
+// let fullName = firstName.concat(" ", lastName);
+
+// Greet the user
+// document.write("Hello, " + fullName);
+// Q7 let city = "Hyderabad";
+    // let result = city.replace("Hyder", "Islam");
+
+    // document.write("Original Word: " + city + "<br>");
+    // document.write("Updated Word: " + result);
+// Q8
+//  var message = "Ali and Sami are best friends. They play cricket and football together.";
+
+    // Replace all occurrences of "and" with "&"
+    // var result = message.replace(/and/g, "&");
+
+    // Display result in browser
+    // document.write("<h3>Original Message:</h3>" + message);
+    // document.write("<h3>After Replacement:</h3>" + result);
+
+    // Q9
+    //     let str = "472";
+
+    // // Convert string to number
+    // let num = Number(str);
+
+    // // Display values and types
+    // document.write("Value of str: " + str + "<br>");
+    // document.write("Type of str: " + typeof str + "<br><br>");
+
+    // document.write("Value of num: " + num + "<br>");
+    // document.write("Type of num: " + typeof num);
+
+    // Q10
+    // Take user input
+    // let userInput = prompt("Enter any text:");
+
+    // Convert input to capital letters
+    // let upperCaseText = userInput.toUpperCase();
+
+    // Display result
+    // document.write("Original Input: " + userInput + "<br>");
+    // document.write("In Capital Letters: " + upperCaseText);
+    // Q11
+        // Take user input
+    // let userInput = prompt("Enter any text:");
+
+    // // Convert input to title case
+    // let titleCase = userInput
+    //     .toLowerCase()
+    //     .split(" ")
+    //     .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+    //     .join(" ");
+
+    // // Display result
+    // document.write("Original Input: " + userInput + "<br>");
+    // document.write("Title Case: " + titleCase);
+// Q12
+ // Number variable
+    // let num = 35.36;
+
+    // // Convert number to string
+    // let str = num.toString();
+
+    // // Remove dot
+    // let result = str.replace(".", "");
+
+    // // Display result
+    // document.write("Number: " + num + "<br>");
+    // document.write("Result: " + result);
+
+    // Q13
+     // Take username input
+    // let username = prompt("Enter your username:");
+    // let isValid = true;
+    // // Check each character using ASCII codes
+    // for (let i = 0; i < username.length; i++) {
+    //     let code = username.charCodeAt(i);
+    //     // ASCII codes:
+    //     // ! = 33
+    //     // , = 44
+    //     // . = 46
+    //     // @ = 64
+    //     if (code === 33 || code === 44 || code === 46 || code === 64) {
+    //         isValid = false;
+    //         break;
+    //     }
+    // }
+    // // Display result
+    // if (isValid) {
+    //     document.write("Valid Username: " + username);
+    // } else {
+    //     document.write("Please enter a valid username without special symbols [@ . , !]");
+    // }
+
+    // Q!4
+        // Array of bakery items
+    // let A = ["cake", "apple pie", "cookie", "chips", "patties"];
+
+    // // Take user input
+    // let userInput = prompt("Welcome to ABC Bakery. What do you want to order?");
+
+    // // Convert input to lowercase for case-insensitive search
+    // let searchItem = userInput.toLowerCase();
+
+    // // Check if item exists
+    // let index = A.indexOf(searchItem);
+
+    // // Display result
+    // if (index !== -1) {
+    //     document.write(searchItem + " is available at index " + index + " in our bakery.");
+    // } else {
+    //     document.write("We are sorry. " + searchItem + " is not available in our bakery.");
+    // }
+    // Q15
+    //  let password = prompt("Enter your password:");
+    // let isValid = true;
+
+    // // Condition 1: At least 6 characters long
+    // if (password.length < 6) {
+    //     isValid = false;
+    // }
+
+    // // Condition 2: Should not start with a number
+    // let firstCharCode = password.charCodeAt(0);
+    // if (firstCharCode >= 48 && firstCharCode <= 57) {
+    //     isValid = false;
+    // }
+
+    // let hasLetter = false;
+    // let hasNumber = false;
+
+    // // Condition 3: Must contain alphabets and numbers
+    // for (let i = 0; i < password.length; i++) {
+    //     let code = password.charCodeAt(i);
+
+    //     // A-Z (65–90), a-z (97–122)
+    //     if ((code >= 65 && code <= 90) || (code >= 97 && code <= 122)) {
+    //         hasLetter = true;
+    //     }
+
+    //     // 0-9 (48–57)
+    //     if (code >= 48 && code <= 57) {
+    //         hasNumber = true;
+    //     }
+    // }
+
+    // if (!hasLetter || !hasNumber) {
+    //     isValid = false;
+    // }
+
+    // // Show result
+    // if (isValid) {
+    //     document.write("Valid Password");
+    // } else {
+    //     document.write("Please enter a valid password (must contain letters & numbers, not start with number, min 6 chars)");
+    // }
+    // Q16
+     // Given string
+    // var university = "University of Karachi";
+
+    // // Convert string to array using split()
+    // var arr = university.split("");
+
+    // // Display each element in browser
+    // for (var i = 0; i < arr.length; i++) {
+    //     document.write(arr[i] + "<br>");
+    // }
+    // Q17
+       // Take user input
+    // let userInput = prompt("Enter any text:");
+
+    // // Get last character
+    // let lastChar = userInput.charAt(userInput.length - 1);
+
+    // // Display result
+    // document.write("User Input: " + userInput + "<br>");
+    // document.write("Last Character: " + lastChar);
+    // Q18
+        // Given string
+    // let text = "The quick brown fox jumps over the lazy dog";
+
+    // // Convert to lowercase for case-insensitive search
+    // let lowerText = text.toLowerCase();
+
+    // // Split into words
+    // let words = lowerText.split(" ");
+
+    // let count = 0;
+
+    // // Count occurrences of "the"
+    // for (let i = 0; i < words.length; i++) {
+    //     if (words[i] === "the") {
+    //         count++;
+    //     }
+    // }
+
+    // Display result
+    // document.write("Text: " + text + "<br>");
+    // document.write("Number of occurrences of 'the': " + count);
